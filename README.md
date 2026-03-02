@@ -1,10 +1,3 @@
-
-### 一键安装命令
-
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/qq48674431/l2tp-Server-dhcp/main/l2tp-Server-dhcp.sh)
-```
-
 # L2TP Server Shell
 
 Debian/Ubuntu 下一键部署 **L2TP（无 IPsec）** VPN 服务端脚本，基于 xl2tpd + ppp + nftables。
@@ -31,6 +24,12 @@ Debian/Ubuntu 下一键部署 **L2TP（无 IPsec）** VPN 服务端脚本，基�
 | L2TP 密码 | 客户端拨号用的密码 | `aa123` |
 | 同时允许的 PPP 连接数 | 默认 1，可填 1–253 | `1` 或 `19` |
 | 内网地址段 | 三组数字或四段 IP | `10.10.10` 或 `10.10.10.2` |
+
+### 一键安装命令
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/qq48674431/l2tp-Server-dhcp/main/l2tp-Server-dhcp.sh)
+```
 
 ---
 
@@ -139,3 +138,8 @@ sudo systemctl restart xl2tpd
 | 公网 IP 为空 | 脚本会尝试 metadata/外网接口；云机一般可拿到，本机可 `curl icanhazip.com` 手动查看 |
 
 ---
+
+## 五、许可证与仓库
+
+- 仓库：<https://github.com/qq48674431/l2tp-Server-dhcp>
+- 脚本：`l2tp-Server-dhcp.sh`
